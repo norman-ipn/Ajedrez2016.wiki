@@ -1,0 +1,6 @@
+Welcome to the Ajedrez2016 wiki!
+
+Funciones que se encargaron a cada quien la clase del lunes 31 de Octubre (cada quién anote la que le tocó)
+
+Carlos Armando Ochoa Ginera (enrocar_corto)
+Leonel Olivares Conchillos (comer_al_paso)
