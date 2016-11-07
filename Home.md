@@ -1,4 +1,4 @@
-¡Bienvenidos a la págian wiki del projecto Ajedrez2016!
+¡Bienvenidos a la página wiki del projecto Ajedrez2016!
 
 # Funciones
 
