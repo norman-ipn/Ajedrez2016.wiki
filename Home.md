@@ -12,4 +12,4 @@ Estas son las funciones que se encargaron a cada quien la clase del lunes 31 de 
 
 Sugerencia de parámetros enteros de retorno:
 Si se puede hacer return 1
-No se puede hacer return -1
+No se puede hacer return 0
