@@ -1,1 +1,0 @@
-compañeros no se muy bien que hacer por favor si me pueden asignar alguna tarea estoy dispuesto a contribuir lo mas posible
