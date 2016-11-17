@@ -8,4 +8,4 @@ Estas son las funciones que se encargaron a cada quien la clase del lunes 31 de 
 * Carlos Armando Ochoa Ginera (enrocar_corto)
 * Leonel Olivares Conchillos (comer_al_paso)
 * Luis Emmanuel Maya Rocha (inicializar, revisar_casilla)
-*Jorge Andrés Hernández García (validar_movimiento_reina).
+* Jorge Andrés Hernández García (validar_movimiento_reina).
