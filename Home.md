@@ -9,3 +9,7 @@ Estas son las funciones que se encargaron a cada quien la clase del lunes 31 de 
 * Leonel Olivares Conchillos (comer_al_paso)
 * Luis Emmanuel Maya Rocha (inicializar, revisar_casilla)
 * Jorge Andrés Hernández García (validar_movimiento_reina).
+
+Sugerencia de parámetros enteros de retorno:
+Si se puede hacer return 1
+No se puede hacer return -1
