@@ -16,4 +16,4 @@ Por lo pronto hay que formalizar el nombre y foto de perfíl para facilitar la e
 - Grupo
 - Nombre completo
 
-Por favor revisen esta wiki para más información. Si tienen dudas, las puedes escribir el la página especial para esta etapa 2.
+Por favor revisen esta wiki para más información. Si tienen dudas, las puedes escribir en la página especial para esta etapa 2, aquí.
