@@ -16,4 +16,4 @@ Por lo pronto hay que formalizar el nombre y foto de perfíl para facilitar la e
 - Grupo
 - Nombre completo
 
-Por favor revisen esta wiki para más información. Si tienen dudas, las puedes escribir en la página especial para esta etapa 2, aquí.
+Por favor revisen esta wiki para más información. Si tienen dudas, las puedes escribir en la página especial para esta etapa 2, [Aquí](https://github.com/norman-ipn/Ajedrez2016/wiki/ETAPA-2.-Dudas).
