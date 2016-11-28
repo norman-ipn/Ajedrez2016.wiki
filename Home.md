@@ -1,15 +1,19 @@
 ¡Bienvenidos a la página wiki del projecto Ajedrez2016!
 
-# Funciones
+# Etapa 1
 
-Estas son las funciones que se encargaron a cada quien la clase del lunes 31 de Octubre 
-(cada quién anote la que le tocó)
+Durante la primera etapa se realizaron trabajos totalmente abiertos, donde cada uno 
+pudo participar de acuerdo a su consideración. El dia domingo 27 de Noviembre de 2016 se realizó 
+el primero corte de colaboradores, donde se dieron de baja a algunos compañeros
+con poca participación.
 
-* Carlos Armando Ochoa Ginera (enrocar_corto)
-* Leonel Olivares Conchillos (comer_al_paso)
-* Luis Emmanuel Maya Rocha (inicializar, revisar_casilla)
-* Jorge Andrés Hernández García (validar_movimiento_reina).
+# Etapa 2
 
-Sugerencia de parámetros enteros de retorno:
-Si se puede hacer return 1
-No se puede hacer return 0
+Esta etapa estará más organizada y se coordinará mediante asignaciones dentro del mismo sistema de github.
+Por lo pronto hay que formalizar el nombre y foto de perfíl para facilitar la evaluación. Es necesario agregar al perfil, los siguientes datos:
+
+- Foto 
+- Grupo
+- Nombre completo
+
+Por favor revisen esta wiki para más información. Si tienen dudas, las puedes escribir el la página especial para esta etapa 2.
