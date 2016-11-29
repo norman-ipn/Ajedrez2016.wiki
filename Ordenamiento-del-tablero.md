@@ -1,4 +1,6 @@
 ¿Qué formato prefieren?
+abrir archivo para visualizar bien.
+Pongan nombre y que opcion prefieren 1 o 2.
   "Este les conviene a los de piezas."
 +                       /*A    B    C    D    E    F    G    H */
   char tablero[8][8] = { 'T', 'C', 'A', 'Q', 'K', 'A', 'C', 'T',  /*1 */
