@@ -26,3 +26,4 @@ Pongan nombre y que opcion prefieren 1 o 2.
                          'T', 'C', 'A', 'Q', 'K', 'A', 'C', 'T', /*1 */
                         
                        };
+Dylan (Drazen420) opción 1.
