@@ -27,3 +27,4 @@ Pongan nombre y que opcion prefieren 1 o 2.
                         
                        };
 Dylan (Drazen420) opción 1.
+Carlos (CharlieC57) opción 2.
