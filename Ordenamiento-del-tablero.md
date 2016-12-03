@@ -28,6 +28,6 @@ Pongan nombre y que opcion prefieren 1 o 2.
                        };
 Dylan (Drazen420) opción 1.
 Carlos (CharlieC57) opción 2.
-Ajitzi (HackerManchister) opción 2 
-Armando (CubeXtreme) opción 2
+Ajitzi (HackerManchister) opción 2.
+Armando (CubeXtreme) opción 2.
 Emmanuel (Emm79) opción 2.
