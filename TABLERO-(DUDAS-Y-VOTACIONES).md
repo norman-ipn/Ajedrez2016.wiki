@@ -3,4 +3,7 @@ cualquier duda o votación se publica y se resuelve aquí.
 
 ***
 
+## ¿MANEJO DE TURNOS?
+Quisiera saber si nosotros nos encargaremos del manejo de turnos, para comenzar a trabajar en ello, o de lo contarario solicito la funcion de manejo de turnos a quien me la pueda proporcionar.
+
 
