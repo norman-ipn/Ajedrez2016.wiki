@@ -8,10 +8,6 @@ Quisiera saber si nosotros nos encargaremos del manejo de turnos, para comenzar 
 
 Respuesta. El manejo de turno es interacción con el usuario, les toca a los del módulo de interfaz.
 
-## tablero invertido
 
-la funcion de invertir_tablero esta incorrecta, también cambia la numeración. El que hizo la función favor de arreglarlo, de lo contrario hare la función yo mismo.
-
-Respuesta. Haz el cambio.
 
 
